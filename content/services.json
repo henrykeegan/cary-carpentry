@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "bespoke-carpentry",
+    "title": "Bespoke Carpentry",
+    "description": "Hand-crafted joinery and timber work designed specifically for your home.",
+    "longDescription": "Every piece of timber we work with is selected with care, shaped with precision, and finished to a standard that will endure for decades. From bespoke fitted wardrobes and library shelving to oak staircase balustrades and window seats — our carpentry is built around how you actually live.",
+    "image": "https://images.pexels.com/photos/26352700/pexels-photo-26352700.jpeg?auto=compress&cs=tinysrgb&w=1200&q=80",
+    "features": [
+      "Fitted wardrobes and storage",
+      "Oak staircase components",
+      "Window seats and alcove shelving",
+      "Internal doors and frames",
+      "Bespoke kitchen cabinetry",
+      "Timber flooring installation"
+    ]
+  },
+  {
+    "slug": "extensions-conversions",
+    "title": "Extensions & Conversions",
+    "description": "Thoughtfully designed single and double-storey extensions that enhance your home.",
+    "longDescription": "We plan and build extensions that feel like they belong — not additions bolted onto the back of a house, but considered spaces that connect seamlessly with what was already there. We handle the full scope: structural groundworks, masonry, carpentry, and fit-out.",
+    "image": "https://images.pexels.com/photos/29854366/pexels-photo-29854366.jpeg?auto=compress&cs=tinysrgb&w=1200&q=80",
+    "features": [
+      "Single and double-storey extensions",
+      "Rear and side return extensions",
+      "Loft conversions",
+      "Garage conversions",
+      "Garden room construction",
+      "Structural alterations"
+    ]
+  },
+  {
+    "slug": "renovations",
+    "title": "Full Renovations",
+    "description": "Whole-home renovations managed from start to finish with minimal disruption.",
+    "longDescription": "Renovation projects require a builder you can trust to co-ordinate every trade, manage timelines honestly, and be on site when they say they will be. We take on whole-home renovations and period property refurbishments where precision and care are non-negotiable.",
+    "image": "https://images.pexels.com/photos/14337012/pexels-photo-14337012.jpeg?auto=compress&cs=tinysrgb&w=1200&q=80",
+    "features": [
+      "Whole-home refurbishment",
+      "Period property renovation",
+      "Bathroom and en-suite fit-out",
+      "Kitchen installation",
+      "Plastering and finish work",
+      "Decoration and tiling"
+    ]
+  },
+  {
+    "slug": "new-builds",
+    "title": "New Builds",
+    "description": "Bespoke new-build homes and outbuildings constructed to the highest standard.",
+    "longDescription": "From timber frame garden studios to complete new-build dwellings on rural plots, we bring the same level of craft and attention to new construction as we do to renovation work. We work closely with architects and structural engineers to deliver buildings that stand apart.",
+    "image": "https://images.pexels.com/photos/30639154/pexels-photo-30639154.jpeg?auto=compress&cs=tinysrgb&w=1200&q=80",
+    "features": [
+      "Timber frame construction",
+      "Garden studios and outbuildings",
+      "Self-build support",
+      "Barn conversions",
+      "Eco-friendly builds",
+      "Oak frame structures"
+    ]
+  },
+  {
+    "slug": "joinery",
+    "title": "Joinery & Fitted Furniture",
+    "description": "Purpose-built furniture that fits your space exactly — no compromises.",
+    "longDescription": "Off-the-shelf furniture rarely fits a room the way it should. We design and build fitted pieces that use every inch of available space and are made to your exact dimensions and finish preferences. From boot rooms to home offices, media units to dressing rooms.",
+    "image": "https://images.pexels.com/photos/14750383/pexels-photo-14750383.jpeg?auto=compress&cs=tinysrgb&w=1200&q=80",
+    "features": [
+      "Fitted wardrobes and dressing rooms",
+      "Home office furniture",
+      "Boot rooms and utility storage",
+      "Media walls and TV units",
+      "Bookshelves and alcove units",
+      "Window seats with storage"
+    ]
+  },
+  {
+    "slug": "landscaping",
+    "title": "Landscaping",
+    "description": "Considered outdoor spaces designed and built to complement your property.",
+    "longDescription": "A well-built home deserves a well-considered garden. We design and construct outdoor spaces that work with the character of the property and the way the clients use their land — from stone terracing and boundary walls to planting schemes and outbuildings. All work is carried out to the same standard as our building work.",
+    "image": "https://images.pexels.com/photos/29854402/pexels-photo-29854402.jpeg?auto=compress&cs=tinysrgb&w=1200&q=80",
+    "features": [
+      "Stone terracing and patios",
+      "Drystone and mortared boundary walls",
+      "Garden drainage and groundworks",
+      "Raised beds and kitchen gardens",
+      "Pathways and steps",
+      "Garden buildings and structures"
+    ]
+  }
+]

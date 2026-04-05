@@ -1,0 +1,177 @@
+'use client'
+
+import { useState, FormEvent } from 'react'
+
+export default function ContactForm() {
+  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle')
+  const [form, setForm] = useState({
+    name: '',
+    email: '',
+    phone: '',
+    projectType: '',
+    location: '',
+    message: '',
+  })
+
+  const projectTypes = [
+    'Extension',
+    'Full renovation',
+    'Bespoke carpentry / joinery',
+    'New build',
+    'Structural works',
+    'Other',
+  ]
+
+  function handleChange(
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
+  ) {
+    setForm({ ...form, [e.target.name]: e.target.value })
+  }
+
+  async function handleSubmit(e: FormEvent) {
+    e.preventDefault()
+    setStatus('sending')
+
+    // Simulate submission — replace with real API call
+    await new Promise((resolve) => setTimeout(resolve, 800))
+    setStatus('sent')
+  }
+
+  if (status === 'sent') {
+    return (
+      <div className="py-20 text-center border border-stone-200">
+        <p className="font-sans text-xs tracking-[0.2em] uppercase text-accent mb-4">
+          Message received
+        </p>
+        <h3 className="font-serif text-3xl font-light text-primary mb-4">
+          Thank you for getting in touch
+        </h3>
+        <p className="font-sans text-sm text-text-muted max-w-sm mx-auto leading-relaxed">
+          We will review your enquiry and come back to you within one business day.
+        </p>
+      </div>
+    )
+  }
+
+  return (
+    <form onSubmit={handleSubmit} className="space-y-8">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        {/* Name */}
+        <div>
+          <label className="block font-sans text-xs tracking-[0.15em] uppercase text-text-muted mb-3">
+            Full name <span className="text-accent">*</span>
+          </label>
+          <input
+            type="text"
+            name="name"
+            value={form.name}
+            onChange={handleChange}
+            required
+            className="w-full border-b border-stone-300 bg-transparent py-3 font-sans text-sm text-primary placeholder:text-stone-400 focus:outline-none focus:border-primary transition-colors"
+            placeholder="Your name"
+          />
+        </div>
+
+        {/* Email */}
+        <div>
+          <label className="block font-sans text-xs tracking-[0.15em] uppercase text-text-muted mb-3">
+            Email address <span className="text-accent">*</span>
+          </label>
+          <input
+            type="email"
+            name="email"
+            value={form.email}
+            onChange={handleChange}
+            required
+            className="w-full border-b border-stone-300 bg-transparent py-3 font-sans text-sm text-primary placeholder:text-stone-400 focus:outline-none focus:border-primary transition-colors"
+            placeholder="your@email.com"
+          />
+        </div>
+
+        {/* Phone */}
+        <div>
+          <label className="block font-sans text-xs tracking-[0.15em] uppercase text-text-muted mb-3">
+            Phone number
+          </label>
+          <input
+            type="tel"
+            name="phone"
+            value={form.phone}
+            onChange={handleChange}
+            className="w-full border-b border-stone-300 bg-transparent py-3 font-sans text-sm text-primary placeholder:text-stone-400 focus:outline-none focus:border-primary transition-colors"
+            placeholder="01234 567 890"
+          />
+        </div>
+
+        {/* Project type */}
+        <div>
+          <label className="block font-sans text-xs tracking-[0.15em] uppercase text-text-muted mb-3">
+            Type of project
+          </label>
+          <select
+            name="projectType"
+            value={form.projectType}
+            onChange={handleChange}
+            className="w-full border-b border-stone-300 bg-transparent py-3 font-sans text-sm text-primary focus:outline-none focus:border-primary transition-colors appearance-none cursor-pointer"
+          >
+            <option value="">Select a category</option>
+            {projectTypes.map((type) => (
+              <option key={type} value={type}>
+                {type}
+              </option>
+            ))}
+          </select>
+        </div>
+      </div>
+
+      {/* Location */}
+      <div>
+        <label className="block font-sans text-xs tracking-[0.15em] uppercase text-text-muted mb-3">
+          Property location
+        </label>
+        <input
+          type="text"
+          name="location"
+          value={form.location}
+          onChange={handleChange}
+          className="w-full border-b border-stone-300 bg-transparent py-3 font-sans text-sm text-primary placeholder:text-stone-400 focus:outline-none focus:border-primary transition-colors"
+          placeholder="Town / village, county"
+        />
+      </div>
+
+      {/* Message */}
+      <div>
+        <label className="block font-sans text-xs tracking-[0.15em] uppercase text-text-muted mb-3">
+          Tell us about your project <span className="text-accent">*</span>
+        </label>
+        <textarea
+          name="message"
+          value={form.message}
+          onChange={handleChange}
+          required
+          rows={6}
+          className="w-full border-b border-stone-300 bg-transparent py-3 font-sans text-sm text-primary placeholder:text-stone-400 focus:outline-none focus:border-primary transition-colors resize-none"
+          placeholder="Please describe your project — what you're hoping to achieve, any timescales, and any other relevant details."
+        />
+      </div>
+
+      <div className="flex items-center justify-between pt-4">
+        <p className="font-sans text-xs text-text-muted">
+          By submitting this form you agree to our{' '}
+          <a href="/privacy-policy" className="underline hover:text-primary">
+            privacy policy
+          </a>
+          .
+        </p>
+        <button
+          type="submit"
+          disabled={status === 'sending'}
+          className="inline-flex items-center gap-3 bg-primary text-white font-sans text-xs tracking-[0.2em] uppercase px-10 py-5 hover:bg-slate-700 transition-colors duration-200 disabled:opacity-60"
+        >
+          {status === 'sending' ? 'Sending…' : 'Send Message'}
+          {status !== 'sending' && <span className="text-base leading-none">→</span>}
+        </button>
+      </div>
+    </form>
+  )
+}

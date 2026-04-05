@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -L https://www.pexels.com/search/__TRACKED_VAR__/ -A Mozilla/5.0)",
+      "Bash(curl -s -L \"https://www.pexels.com/search/cotswold/\" -A \"Mozilla/5.0\")",
+      "Bash(curl -s \"https://www.pexels.com/en-us/search/cotswold%20village/?format=json&page=1&per_page=20\" -A \"Mozilla/5.0\")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); [print\\(p['src']['large2x']\\) for p in d.get\\('photos',[]\\)]\")",
+      "Bash(curl -s -L https://www.pexels.com/photo/__TRACKED_VAR__/ -A Mozilla/5.0)",
+      "Bash(curl -s -o /dev/null -w '%{http_code}' 'https://images.pexels.com/photos/__TRACKED_VAR__/pexels-photo-__TRACKED_VAR__.jpeg?auto=compress&cs=tinysrgb&w=100')",
+      "Bash(npm run:*)"
+    ]
+  }
+}
