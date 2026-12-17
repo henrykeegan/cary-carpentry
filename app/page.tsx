@@ -7,6 +7,23 @@ import CTASection from '@/components/CTA'
 import { CTAButton } from '@/components/CTA'
 import { getPortfolioProjects, getServices } from '@/lib/content'
 
+// Short extracts from reviews on Richard's previous website
+const clientStories = [
+  {
+    quote:
+      'Excellent professionalism, impressive attention to detail, great problem-solver, knowledgeable and utterly reliable.',
+    name: 'S Wild',
+  },
+  {
+    quote: 'He is always positive and nothing is too much trouble.',
+    name: 'Geoffrey George',
+  },
+  {
+    quote: 'He is also thoughtful and careful when working in the house.',
+    name: 'Philip & Caroline Langston',
+  },
+]
+
 export default async function HomePage() {
   const projects = await getPortfolioProjects()
   const services = getServices()
@@ -18,7 +35,7 @@ export default async function HomePage() {
       {/* Hero */}
       <Hero
         title="Built with care. Built to last."
-        subtitle="Cary Carpentry & Building delivers premium craftsmanship across carpentry, extensions, and renovation projects."
+        subtitle="Cary Carpentry and Building delivers premium craftsmanship across carpentry, extensions, and renovation projects."
         image="https://images.pexels.com/photos/31990436/pexels-photo-31990436.jpeg?auto=compress&cs=tinysrgb&w=1920&q=80"
         imageAlt="Cotswold village panorama"
       >
@@ -34,14 +51,14 @@ export default async function HomePage() {
                 About the company
               </p>
               <h2 className="font-serif text-4xl lg:text-5xl xl:text-6xl font-light text-primary leading-tight text-balance">
-                Rooted in the South West, committed to quality
+                Rooted in Wiltshire, committed to quality
               </h2>
             </div>
             <div className="lg:col-span-7 lg:pt-20">
               <div className="space-y-5 font-sans text-base text-text-muted leading-relaxed max-w-xl">
                 <p>
                   We are a small, experienced team of carpenters and builders based
-                  in Castle Cary, Somerset. We work on a selective range of projects
+                  in Corston, near Malmesbury. We work on a selective range of projects
                   each year — extensions, renovations, and bespoke joinery — giving
                   each one the time and attention it deserves.
                 </p>
@@ -59,29 +76,6 @@ export default async function HomePage() {
           </div>
         </Container>
       </Section>
-
-      {/* Stats bar */}
-      <div className="bg-primary py-16">
-        <Container>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-0 lg:divide-x lg:divide-slate-600">
-            {[
-              { value: '18+', label: 'Years experience' },
-              { value: '200+', label: 'Projects completed' },
-              { value: '100%', label: 'Client satisfaction' },
-              { value: 'CSCS', label: 'Fully accredited' },
-            ].map((stat) => (
-              <div key={stat.label} className="text-center lg:px-8">
-                <p className="font-serif text-4xl lg:text-5xl font-light text-accent">
-                  {stat.value}
-                </p>
-                <p className="mt-2 font-sans text-xs tracking-[0.15em] uppercase text-stone-400">
-                  {stat.label}
-                </p>
-              </div>
-            ))}
-          </div>
-        </Container>
-      </div>
 
       {/* Services */}
       <Section stone>
@@ -146,7 +140,7 @@ export default async function HomePage() {
               >
                 <div
                   className={`relative overflow-hidden ${
-                    index === 0 ? 'aspect-[4/3] lg:aspect-auto lg:h-full min-h-[320px]' : 'aspect-[4/3]'
+                    index === 0 ? 'aspect-[4/3] lg:aspect-auto lg:h-full lg:min-h-[320px]' : 'aspect-[4/3]'
                   }`}
                 >
                   <Image
@@ -168,11 +162,50 @@ export default async function HomePage() {
                     </span>
                   </div>
                   <p className="mt-1 font-sans text-xs text-text-muted">
-                    {project.location} · {project.type}
+                    {[project.location, project.type].filter(Boolean).join(' · ')}
                   </p>
                 </div>
               </Link>
             ))}
+          </div>
+        </Container>
+      </Section>
+
+      {/* Client stories */}
+      <Section dark>
+        <Container>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24 items-center">
+            <figure className="lg:col-span-5">
+              <div className="relative aspect-[4/3] lg:aspect-[4/5] overflow-hidden">
+                <Image
+                  src="/images/portfolio/kitchen-rebuild/03-finished.jpg"
+                  alt="Completed kitchen with grey units and a roof window"
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 1024px) 100vw, 40vw"
+                />
+              </div>
+              <figcaption className="mt-3 font-sans text-sm text-stone-300">
+                <Link href="/portfolio/kitchen-rebuild" className="underline underline-offset-4 hover:text-white">
+                  Kitchen rebuild, Corston
+                </Link>
+              </figcaption>
+            </figure>
+            <div className="lg:col-span-7">
+              <h2 className="font-serif text-4xl lg:text-5xl font-light text-white leading-tight text-balance">
+                What our clients say
+              </h2>
+              <div className="mt-10 divide-y divide-slate-500">
+                {clientStories.map((story) => (
+                  <blockquote key={story.name} className="py-8 first:pt-0 last:pb-0">
+                    <p className="font-serif text-xl lg:text-2xl font-light text-white leading-relaxed">
+                      “{story.quote}”
+                    </p>
+                    <footer className="mt-4 font-sans text-sm text-stone-300">{story.name}</footer>
+                  </blockquote>
+                ))}
+              </div>
+            </div>
           </div>
         </Container>
       </Section>

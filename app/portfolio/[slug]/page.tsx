@@ -8,6 +8,24 @@ import CTASection from '@/components/CTA'
 import { CTAButton } from '@/components/CTA'
 import { getPortfolioProject, getPortfolioProjects } from '@/lib/content'
 
+const galleryLayouts = {
+  full: {
+    item: 'sm:col-span-6',
+    frame: 'aspect-[4/3] sm:aspect-[16/9]',
+    sizes: '(max-width: 1408px) 100vw, 1312px',
+  },
+  half: {
+    item: 'sm:col-span-3',
+    frame: 'aspect-[4/3]',
+    sizes: '(max-width: 640px) 100vw, 50vw',
+  },
+  third: {
+    item: 'sm:col-span-2',
+    frame: 'aspect-[3/4]',
+    sizes: '(max-width: 640px) 100vw, 33vw',
+  },
+}
+
 interface Props {
   params: { slug: string }
 }
@@ -62,9 +80,7 @@ export default async function PortfolioProjectPage({ params }: Props) {
             {project.title}
           </h1>
           <div className="mt-6 flex flex-wrap gap-6 font-sans text-sm text-stone-300">
-            <span>{project.location}</span>
-            <span>·</span>
-            <span>{project.year}</span>
+            {[project.location, project.year].filter(Boolean).join(' · ')}
           </div>
         </div>
       </div>
@@ -87,7 +103,7 @@ export default async function PortfolioProjectPage({ params }: Props) {
                   { label: 'Location', value: project.location },
                   { label: 'Project type', value: project.type },
                   { label: 'Completed', value: project.year },
-                ].map((item) => (
+                ].filter((item) => item.value).map((item) => (
                   <div key={item.label} className="border-t border-stone-300 pt-6">
                     <p className="font-sans text-xs tracking-[0.15em] uppercase text-text-muted mb-2">
                       {item.label}
@@ -105,27 +121,28 @@ export default async function PortfolioProjectPage({ params }: Props) {
       {project.images.length > 0 && (
         <Section>
           <Container>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              {project.images.map((image, index) => (
-                <div
-                  key={index}
-                  className={`relative overflow-hidden ${
-                    index === 0 ? 'sm:col-span-2 lg:col-span-2 aspect-[16/9]' : 'aspect-[4/3]'
-                  }`}
-                >
-                  <Image
-                    src={image}
-                    alt={`${project.title} — image ${index + 1}`}
-                    fill
-                    className="object-cover"
-                    sizes={
-                      index === 0
-                        ? '(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 66vw'
-                        : '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw'
-                    }
-                  />
-                </div>
-              ))}
+            <div className="grid grid-cols-1 sm:grid-cols-6 gap-x-4 gap-y-8">
+              {project.images.map((image) => {
+                const layout = galleryLayouts[image.layout]
+                return (
+                  <figure key={image.src} className={layout.item}>
+                    <div className={`relative overflow-hidden ${layout.frame}`}>
+                      <Image
+                        src={image.src}
+                        alt={image.caption || project.title}
+                        fill
+                        className="object-cover"
+                        sizes={layout.sizes}
+                      />
+                    </div>
+                    {image.caption && (
+                      <figcaption className="mt-3 font-sans text-sm text-text-muted leading-relaxed">
+                        {image.caption}
+                      </figcaption>
+                    )}
+                  </figure>
+                )
+              })}
             </div>
           </Container>
         </Section>
@@ -176,7 +193,7 @@ export default async function PortfolioProjectPage({ params }: Props) {
                     {project.title}
                   </h3>
                   <p className="mt-1 font-sans text-xs text-text-muted">
-                    {project.location} · {project.type} · {project.year}
+                    {[project.location, project.type, project.year].filter(Boolean).join(' · ')}
                   </p>
                 </Link>
               ))}

@@ -1,4 +1,6 @@
 ---
+# Hidden from the site: only stock photos so far. Add real photos, then delete this line and the next.
+draft: true
 title: "Farm Studio"
 excerpt: "A new-build timber frame studio and workshop on a working farm outside Shepton Mallet."
 description: "Designed by a local architect, this timber frame studio provides workspace and gallery space for an artist couple on their farm. The structure is clad in larch that will silver over time, with a zinc roof and large south-facing glazing. We carried out the full build from groundworks to final fit-out."

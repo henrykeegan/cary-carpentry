@@ -9,7 +9,7 @@ import { CTAButton } from '@/components/CTA'
 export const metadata: Metadata = {
   title: 'About',
   description:
-    'Learn about Cary Carpentry & Building — a small, experienced team of carpenters and builders based in Castle Cary, Somerset.',
+    'Learn about Cary Carpentry and Building — a small, experienced team of carpenters and builders based in Corston, near Malmesbury, Wiltshire.',
 }
 
 export default function AboutPage() {
@@ -36,15 +36,13 @@ export default function AboutPage() {
 
               <div className="mt-8 space-y-5 font-sans text-sm lg:text-base text-text-muted leading-relaxed">
                 <p>
-                  Cary Carpentry & Building was founded by Richard Cary in 2006
-                  after fifteen years working on high-end residential projects
-                  across Somerset and Dorset. The intention was always to build a
+                  Cary Carpentry and Building was founded by Richard Cary in 2020
+                  after fifteen years working on high-end residential projects.
+                  The intention was always to build a
                   small practice with a strong reputation — not to chase volume.
                 </p>
                 <p>
-                  Today, the team consists of five experienced craftsmen: two
-                  joiners, two general builders, and a site manager. We cover
-                  everything from bespoke furniture to full extensions and whole-home
+                  We cover everything from bespoke furniture to full extensions and whole-home
                   renovations, but we work on a relatively small number of projects
                   at any one time.
                 </p>
@@ -60,8 +58,8 @@ export default function AboutPage() {
             <div className="relative">
               <div className="relative aspect-[3/4] overflow-hidden">
                 <Image
-                  src="https://images.pexels.com/photos/14337012/pexels-photo-14337012.jpeg?auto=compress&cs=tinysrgb&w=1200&q=80"
-                  alt="Cotswold stone manor house"
+                  src="/images/portfolio/village-shop-conversion/04-fireplace.jpg"
+                  alt="Fireplace in reclaimed brick with an oak beam"
                   fill
                   className="object-cover"
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -109,7 +107,7 @@ export default function AboutPage() {
               },
               {
                 title: 'Local sourcing',
-                body: 'Where possible, we source materials locally — Somerset oak, local stone, and tradesmens\' supplies from regional merchants who we have worked with for years.',
+                body: 'Where possible, we source materials locally — timber, local stone, and tradesmens\' supplies from regional merchants who we have worked with for years.',
               },
             ].map((value) => (
               <div key={value.title} className="border-t border-stone-300 pt-8">
@@ -131,8 +129,8 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
             <div className="relative aspect-[4/3] overflow-hidden">
               <Image
-                src="https://images.pexels.com/photos/31990436/pexels-photo-31990436.jpeg?auto=compress&cs=tinysrgb&w=1200&q=80"
-                alt="Cotswold village"
+                src="/images/portfolio/garden-studio-shed/hero.jpg"
+                alt="Timber-clad garden studio with sliding doors"
                 fill
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -146,7 +144,7 @@ export default function AboutPage() {
                 See what we have built
               </h2>
               <p className="mt-6 font-sans text-sm lg:text-base text-text-muted leading-relaxed max-w-md">
-                Browse our portfolio of completed projects — extensions, renovations, bespoke joinery, and new builds across Somerset and South West England.
+                Browse photographs of our recent projects, from a listed shop front in Tetbury to garden studios and outdoor joinery.
               </p>
               <div className="mt-10">
                 <CTAButton href="/portfolio" label="View Portfolio" variant="primary" />
@@ -156,25 +154,20 @@ export default function AboutPage() {
         </Container>
       </Section>
 
-      {/* Accreditations */}
+      {/* Trade membership */}
       <Section stone tight>
         <Container>
-          <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
-            <p className="font-sans text-xs tracking-[0.2em] uppercase text-text-muted">
-              Accreditations & affiliations
+          <div className="flex flex-col sm:flex-row sm:items-center gap-8">
+            <Image
+              src="/images/fmb-logo.png"
+              alt="Federation of Master Builders"
+              width={231}
+              height={139}
+              className="w-40 h-auto"
+            />
+            <p className="font-serif text-2xl font-light text-primary leading-snug text-balance">
+              We are a member of the Federation of Master Builders.
             </p>
-            <div className="flex flex-wrap gap-12 items-center">
-              {['CSCS Certified', 'FMB Member', 'Fully Insured', 'NHBC Registered'].map((item) => (
-                <div key={item} className="text-center">
-                  <div className="w-16 h-16 border border-stone-300 flex items-center justify-center mb-2 mx-auto">
-                    <span className="font-sans text-[10px] tracking-widest uppercase text-text-muted text-center leading-tight px-1">
-                      {item.split(' ')[0]}
-                    </span>
-                  </div>
-                  <p className="font-sans text-xs text-text-muted">{item}</p>
-                </div>
-              ))}
-            </div>
           </div>
         </Container>
       </Section>

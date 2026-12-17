@@ -1,4 +1,6 @@
 ---
+# Hidden from the site: only stock photos so far. Add real photos, then delete this line and the next.
+draft: true
 title: "Mendip Cottage"
 excerpt: "Sensitive renovation of a stone cottage on the Mendip Hills, adding a kitchen extension and new bathroom."
 description: "A modest but carefully executed renovation of a two-bedroom stone cottage near Wells. The project added a single-storey kitchen extension to the rear, replaced the original bathroom, and carried out general repairs throughout including roof works, re-pointing, and new oak joinery."

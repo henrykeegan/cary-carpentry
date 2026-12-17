@@ -8,7 +8,7 @@ import CTASection from '@/components/CTA'
 export const metadata: Metadata = {
   title: 'How We Work',
   description:
-    'Our straightforward process — from initial consultation through to handover. Honest building work in Somerset.',
+    'Our straightforward process — from initial consultation through to handover. Honest building work in Wiltshire and Gloucestershire.',
 }
 
 const steps = [
@@ -43,7 +43,7 @@ const steps = [
     image: 'https://images.pexels.com/photos/29854360/pexels-photo-29854360.jpeg?auto=compress&cs=tinysrgb&w=1200&q=80',
     imageAlt: 'Cotswold high street stone buildings',
     body: [
-      'We start when we say we will start. Our team is on site every scheduled working day, and the site manager is reachable throughout the project.',
+      'We start when we say we will start. Our team is on site every scheduled working day, and Richard is reachable throughout the project.',
       'We keep you updated on progress with weekly written updates and flag any issues as soon as they arise — not as a surprise on completion. Where a decision is needed, we explain the options clearly and promptly.',
       'Our sites are kept tidy and secured at the end of each day. We work considerate hours and always treat your home with respect.',
     ],
@@ -141,7 +141,7 @@ export default function HowWeWorkPage() {
                   'A named contact for the duration of your project',
                   'Weekly progress updates without having to ask',
                   'Transparent pricing with no surprise extras',
-                  'A fully accredited, insured team on site',
+                  'An experienced, insured team on site',
                   'Materials sourced responsibly and to specification',
                   'A thorough snag process before final sign-off',
                 ].map((item) => (

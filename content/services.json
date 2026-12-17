@@ -1,10 +1,25 @@
 [
   {
+    "slug": "restoration",
+    "title": "Restoration & Listed Buildings",
+    "description": "Careful repair of older and listed buildings, from rotten timber to failing leadwork.",
+    "longDescription": "Older buildings need a different approach. We have considerable experience of working on listed properties: splicing new timber into original frames, replacing structural lintels like for like, and renewing leadwork, so that the character of the building is kept and the repair lasts.",
+    "image": "/images/portfolio/roof-lantern-refurbishment/finished.jpg",
+    "features": [
+      "Listed building repairs",
+      "Structural timber replacement",
+      "Shop front restoration",
+      "Roof lanterns and glazing",
+      "Lead roofs and box gutters",
+      "Window and frame repairs"
+    ]
+  },
+  {
     "slug": "bespoke-carpentry",
     "title": "Bespoke Carpentry",
     "description": "Hand-crafted joinery and timber work designed specifically for your home.",
     "longDescription": "Every piece of timber we work with is selected with care, shaped with precision, and finished to a standard that will endure for decades. From bespoke fitted wardrobes and library shelving to oak staircase balustrades and window seats — our carpentry is built around how you actually live.",
-    "image": "https://images.pexels.com/photos/26352700/pexels-photo-26352700.jpeg?auto=compress&cs=tinysrgb&w=1200&q=80",
+    "image": "/images/services/staircase.jpg",
     "features": [
       "Fitted wardrobes and storage",
       "Oak staircase components",
@@ -19,7 +34,7 @@
     "title": "Extensions & Conversions",
     "description": "Thoughtfully designed single and double-storey extensions that enhance your home.",
     "longDescription": "We plan and build extensions that feel like they belong — not additions bolted onto the back of a house, but considered spaces that connect seamlessly with what was already there. We handle the full scope: structural groundworks, masonry, carpentry, and fit-out.",
-    "image": "https://images.pexels.com/photos/29854366/pexels-photo-29854366.jpeg?auto=compress&cs=tinysrgb&w=1200&q=80",
+    "image": "/images/portfolio/brick-extension/hero.jpg",
     "features": [
       "Single and double-storey extensions",
       "Rear and side return extensions",
@@ -34,7 +49,7 @@
     "title": "Full Renovations",
     "description": "Whole-home renovations managed from start to finish with minimal disruption.",
     "longDescription": "Renovation projects require a builder you can trust to co-ordinate every trade, manage timelines honestly, and be on site when they say they will be. We take on whole-home renovations and period property refurbishments where precision and care are non-negotiable.",
-    "image": "https://images.pexels.com/photos/14337012/pexels-photo-14337012.jpeg?auto=compress&cs=tinysrgb&w=1200&q=80",
+    "image": "/images/portfolio/village-shop-conversion/hero.jpg",
     "features": [
       "Whole-home refurbishment",
       "Period property renovation",
@@ -79,7 +94,7 @@
     "title": "Landscaping",
     "description": "Considered outdoor spaces designed and built to complement your property.",
     "longDescription": "A well-built home deserves a well-considered garden. We design and construct outdoor spaces that work with the character of the property and the way the clients use their land — from stone terracing and boundary walls to planting schemes and outbuildings. All work is carried out to the same standard as our building work.",
-    "image": "https://images.pexels.com/photos/29854402/pexels-photo-29854402.jpeg?auto=compress&cs=tinysrgb&w=1200&q=80",
+    "image": "/images/portfolio/bespoke-garden-structures/09-sea-view-deck.jpg",
     "features": [
       "Stone terracing and patios",
       "Drystone and mortared boundary walls",

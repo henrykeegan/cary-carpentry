@@ -1,4 +1,6 @@
 ---
+# Hidden from the site: only stock photos so far. Add real photos, then delete this line and the next.
+draft: true
 title: "Library & Study Joinery"
 excerpt: "Bespoke fitted library, study cabinetry, and a new staircase for a Victorian rectory near Castle Cary."
 description: "A purely joinery-focused commission in a large Victorian rectory. The brief covered the design and installation of a full-height fitted library in the drawing room, a study with fitted cabinetry and a built-in window seat, and a replacement staircase in painted hardwood with turned balusters to match the original style of the house."

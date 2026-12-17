@@ -10,7 +10,7 @@ import { getServices } from '@/lib/content'
 export const metadata: Metadata = {
   title: 'Services',
   description:
-    'Bespoke carpentry, extensions, renovations, new builds, and joinery across Somerset and South West England.',
+    'Bespoke carpentry, extensions, renovations, new builds, and joinery across Wiltshire and Gloucestershire.',
 }
 
 export default function ServicesPage() {
@@ -95,8 +95,8 @@ export default function ServicesPage() {
                 a: 'Yes. We work on standalone joinery commissions as well as larger build projects. If you have a specific piece of furniture or a single room in mind, we are happy to quote.',
               },
               {
-                q: 'Do you work across the whole South West?',
-                a: 'Our main area is Somerset and the surrounding counties. We occasionally take on projects further afield for repeat clients or particularly interesting commissions.',
+                q: 'Which areas do you cover?',
+                a: 'We mainly work in Wiltshire and Gloucestershire. We occasionally take on projects further afield for repeat clients or particularly interesting commissions.',
               },
               {
                 q: 'Do you manage planning applications?',

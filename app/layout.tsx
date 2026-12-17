@@ -20,24 +20,26 @@ const cormorant = Cormorant_Garamond({
 
 export const metadata: Metadata = {
   title: {
-    default: 'Cary Carpentry & Building | Premium Craftsmanship, South West England',
-    template: '%s | Cary Carpentry & Building',
+    default: 'Cary Carpentry and Building | Premium Craftsmanship, Wiltshire & Gloucestershire',
+    template: '%s | Cary Carpentry and Building',
   },
   description:
-    'Cary Carpentry & Building delivers exceptional carpentry, extensions, and bespoke building projects across South West England. Precision craftsmanship, honest work.',
+    'Cary Carpentry and Building delivers exceptional carpentry, extensions, and bespoke building projects across Wiltshire and Gloucestershire. Precision craftsmanship, honest work.',
   keywords: [
     'carpentry',
     'building contractor',
     'extensions',
     'bespoke joinery',
-    'South West England',
-    'Somerset',
+    'listed building restoration',
+    'Wiltshire',
+    'Gloucestershire',
+    'Malmesbury',
     'home renovation',
   ],
   openGraph: {
     type: 'website',
     locale: 'en_GB',
-    siteName: 'Cary Carpentry & Building',
+    siteName: 'Cary Carpentry and Building',
   },
 }
 

@@ -1,4 +1,6 @@
 ---
+# Hidden from the site: only stock photos so far. Add real photos, then delete this line and the next.
+draft: true
 title: "Bruton Townhouse"
 excerpt: "Complete refurbishment of a Grade II listed Georgian townhouse in the centre of Bruton."
 description: "A meticulous refurbishment of a four-storey Georgian townhouse, working sensitively with the listed building constraints to introduce modern amenity without compromising the original fabric. The project included new bathrooms on each floor, a bespoke kitchen, and the restoration of original cornicing, shutters, and sash windows throughout."

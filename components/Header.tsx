@@ -31,14 +31,14 @@ export default function Header() {
           <Link href="/" className="flex items-center gap-3 group">
             <Image
               src="/logo.jpg"
-              alt="Cary Carpentry & Building"
+              alt="Cary Carpentry and Building"
               width={52}
               height={52}
               className="rounded-full flex-shrink-0"
               priority
             />
             <span className="hidden sm:block font-sans text-[11px] tracking-[0.18em] uppercase text-primary group-hover:text-accent transition-colors duration-200 leading-tight">
-              Cary Building<br />& Carpentry
+              Cary Carpentry<br />and Building
             </span>
           </Link>
 

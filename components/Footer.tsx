@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import Link from 'next/link'
 
 const links = [
@@ -18,30 +19,42 @@ export default function Footer() {
           <div className="md:col-span-2">
             <div className="mb-6">
               <span className="font-serif text-2xl font-medium text-white tracking-wide">
-                Cary Building & Carpentry
+                Cary Carpentry and Building
               </span>
             </div>
             <p className="font-sans text-sm leading-relaxed text-stone-400 max-w-xs">
-              Precision craftsmanship and honest building work across South West
-              England. From bespoke joinery to full extensions — built to last.
+              Precision craftsmanship and honest building work across Wiltshire
+              and Gloucestershire. From bespoke joinery to full extensions — built to last.
             </p>
             <div className="mt-8">
               <p className="font-sans text-xs tracking-[0.15em] uppercase text-stone-500 mb-3">
                 Get in touch
               </p>
               <a
-                href="tel:+441234567890"
+                href="tel:+447585443403"
                 className="font-serif text-xl text-white hover:text-accent transition-colors duration-200"
               >
-                01234 567 890
+                07585 443403
               </a>
               <br />
               <a
-                href="mailto:hello@carycarpentry.co.uk"
+                href="mailto:rich@carycarpentryandbuilding.co.uk"
                 className="font-sans text-sm text-stone-400 hover:text-accent transition-colors duration-200 mt-1 inline-block"
               >
-                hello@carycarpentry.co.uk
+                rich@carycarpentryandbuilding.co.uk
               </a>
+              <address className="mt-4 font-sans text-sm not-italic text-stone-400 leading-relaxed">
+                The Old Village Store, Corston,
+                <br />
+                Malmesbury, SN16 0HJ
+              </address>
+              <Image
+                src="/images/fmb-logo.png"
+                alt="Federation of Master Builders"
+                width={231}
+                height={139}
+                className="mt-8 w-36 h-auto"
+              />
             </div>
           </div>
 
@@ -68,11 +81,11 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="mt-16 pt-8 border-t border-slate-700 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
           <p className="font-sans text-xs text-stone-600">
-            © {new Date().getFullYear()} Cary Carpentry & Building Ltd. All
+            © {new Date().getFullYear()} Cary Carpentry and Building Ltd. All
             rights reserved.
           </p>
           <p className="font-sans text-xs text-stone-600">
-            Registered in England & Wales · No. 12345678
+            Registered in England & Wales · No. 16243049
           </p>
         </div>
       </div>

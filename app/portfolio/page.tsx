@@ -10,7 +10,7 @@ import { getPortfolioProjects } from '@/lib/content'
 export const metadata: Metadata = {
   title: 'Portfolio',
   description:
-    'Selected projects from Cary Carpentry & Building — extensions, renovations, new builds, and bespoke joinery across Somerset.',
+    'Selected projects from Cary Carpentry and Building: heritage restoration, renovations, extensions, and garden buildings.',
 }
 
 export default async function PortfolioPage() {
@@ -21,8 +21,8 @@ export default async function PortfolioPage() {
       <Hero
         eyebrow="Our work"
         title="Projects we are proud of"
-        image="https://images.pexels.com/photos/14750161/pexels-photo-14750161.jpeg?auto=compress&cs=tinysrgb&w=1920&q=80"
-        imageAlt="Cotswold manor house in morning mist"
+        image="/images/portfolio/bespoke-garden-structures/hero.jpg"
+        imageAlt="Timber trellis and garden gate above a stone wall"
       />
 
       <Section>
@@ -33,11 +33,11 @@ export default async function PortfolioPage() {
                 Selected work
               </p>
               <h2 className="font-serif text-4xl lg:text-5xl font-light text-primary leading-tight text-balance max-w-lg">
-                {projects.length} projects, each one different
+                Our work, photographed on site
               </h2>
             </div>
             <p className="font-sans text-sm text-text-muted max-w-xs leading-relaxed">
-              Somerset and South West England · 2018–2024
+              Restoration, renovations, extensions, and garden buildings
             </p>
           </div>
 
@@ -68,9 +68,11 @@ export default async function PortfolioPage() {
                       {project.year}
                     </span>
                   </div>
-                  <p className="mt-1 font-sans text-xs text-text-muted">
-                    {project.location}
-                  </p>
+                  {project.location && (
+                    <p className="mt-1 font-sans text-xs text-text-muted">
+                      {project.location}
+                    </p>
+                  )}
                   <p className="mt-3 font-sans text-xs tracking-[0.1em] uppercase text-accent">
                     {project.type}
                   </p>

@@ -1,4 +1,6 @@
 ---
+# Hidden from the site: only stock photos so far. Add real photos, then delete this line and the next.
+draft: true
 title: "Mill House Extension"
 excerpt: "A generous rear extension and full interior refurbishment of a 19th-century Somerset mill house."
 description: "This project involved a significant rear extension to an existing Victorian mill house near Bruton. The brief called for a large open-plan kitchen and dining area that connected directly to the garden, retaining the period character of the original structure while introducing contemporary detailing throughout."

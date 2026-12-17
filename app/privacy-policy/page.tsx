@@ -4,7 +4,7 @@ import Container from '@/components/Container'
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
-  description: 'Privacy policy for Cary Carpentry & Building.',
+  description: 'Privacy policy for Cary Carpentry and Building.',
 }
 
 export default function PrivacyPolicyPage() {
@@ -32,7 +32,7 @@ export default function PrivacyPolicyPage() {
               {
                 title: '1. Who we are',
                 content:
-                  'Cary Carpentry & Building Ltd ("we", "our", "us") is a building and carpentry company registered in England and Wales. Registered address: Castle Cary, Somerset BA7. Company number: 12345678. We are the data controller for the personal data described in this policy.',
+                  'Cary Carpentry and Building Ltd ("we", "our", "us") is a building and carpentry company registered in England and Wales. Registered address: The Old Village Store, Corston, Malmesbury, SN16 0HJ. Company number: 16243049. We are the data controller for the personal data described in this policy.',
               },
               {
                 title: '2. What data we collect',
@@ -52,7 +52,7 @@ export default function PrivacyPolicyPage() {
               {
                 title: '5. Your rights',
                 content:
-                  'You have the right to access the personal data we hold about you, to request its correction or deletion, and to object to or restrict its processing. To exercise any of these rights, please contact us at hello@carycarpentry.co.uk.',
+                  'You have the right to access the personal data we hold about you, to request its correction or deletion, and to object to or restrict its processing. To exercise any of these rights, please contact us at rich@carycarpentryandbuilding.co.uk.',
               },
               {
                 title: '6. Security',
@@ -62,7 +62,7 @@ export default function PrivacyPolicyPage() {
               {
                 title: '7. Contact',
                 content:
-                  'If you have questions about this policy or wish to exercise your rights, please email hello@carycarpentry.co.uk or write to us at our registered address. If you are not satisfied with our response, you have the right to complain to the Information Commissioner\'s Office (ICO) at ico.org.uk.',
+                  'If you have questions about this policy or wish to exercise your rights, please email rich@carycarpentryandbuilding.co.uk or write to us at our registered address. If you are not satisfied with our response, you have the right to complain to the Information Commissioner\'s Office (ICO) at ico.org.uk.',
               },
             ].map((section) => (
               <div key={section.title} className="border-t border-stone-200 pt-8">
