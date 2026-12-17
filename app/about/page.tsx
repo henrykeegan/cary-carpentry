@@ -36,8 +36,7 @@ export default function AboutPage() {
 
               <div className="mt-8 space-y-5 font-sans text-sm lg:text-base text-text-muted leading-relaxed">
                 <p>
-                  Cary Carpentry and Building was founded by Richard Cary in 2020
-                  after fifteen years working on high-end residential projects.
+                  Cary Carpentry and Building was founded by Richard Cary in 2020.
                   The intention was always to build a
                   small practice with a strong reputation — not to chase volume.
                 </p>

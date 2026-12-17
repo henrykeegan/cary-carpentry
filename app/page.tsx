@@ -45,7 +45,7 @@ export default async function HomePage() {
       {/* Intro */}
       <Section>
         <Container>
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-12 xl:gap-24 items-start">
             <div className="lg:col-span-5">
               <p className="font-sans text-xs tracking-[0.2em] uppercase text-accent mb-8">
                 About the company
@@ -174,7 +174,7 @@ export default async function HomePage() {
       {/* Client stories */}
       <Section dark>
         <Container>
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-12 xl:gap-24 items-center">
             <figure className="lg:col-span-5">
               <div className="relative aspect-[4/3] lg:aspect-[4/5] overflow-hidden">
                 <Image

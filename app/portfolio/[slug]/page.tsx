@@ -27,7 +27,7 @@ const galleryLayouts = {
 }
 
 interface Props {
-  params: { slug: string }
+  params: Promise<{ slug: string }>
 }
 
 export async function generateStaticParams() {
@@ -36,7 +36,8 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const project = await getPortfolioProject(params.slug)
+  const { slug } = await params
+  const project = await getPortfolioProject(slug)
   if (!project) return {}
   return {
     title: project.title,
@@ -45,7 +46,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function PortfolioProjectPage({ params }: Props) {
-  const project = await getPortfolioProject(params.slug)
+  const { slug } = await params
+  const project = await getPortfolioProject(slug)
   if (!project) notFound()
 
   const allProjects = await getPortfolioProjects()

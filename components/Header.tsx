@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect } from 'react'
+import { useState } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import { usePathname } from 'next/navigation'
@@ -19,16 +19,12 @@ export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false)
   const pathname = usePathname()
 
-  useEffect(() => {
-    setMenuOpen(false)
-  }, [pathname])
-
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-background border-b border-stone-200">
       <div className="max-w-8xl mx-auto px-6 lg:px-12">
         <div className="flex items-center justify-between h-20 lg:h-24">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-3 group">
+          <Link href="/" onClick={() => setMenuOpen(false)} className="flex items-center gap-3 group">
             <Image
               src="/logo.jpg"
               alt="Cary Carpentry and Building"
@@ -100,6 +96,7 @@ export default function Header() {
             <Link
               key={link.href}
               href={link.href}
+              onClick={() => setMenuOpen(false)}
               className={clsx(
                 'font-sans text-sm tracking-[0.08em] uppercase transition-colors duration-200',
                 pathname === link.href ? 'text-accent' : 'text-primary'

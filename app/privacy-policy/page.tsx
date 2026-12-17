@@ -20,7 +20,7 @@ export default function PrivacyPolicyPage() {
             Privacy Policy
           </h1>
           <p className="mt-4 font-sans text-sm text-stone-400">
-            Last updated: January 2024
+            Last updated: December 2026
           </p>
         </Container>
       </div>
@@ -42,7 +42,7 @@ export default function PrivacyPolicyPage() {
               {
                 title: '3. How we use your data',
                 content:
-                  'We use your contact details solely to respond to your enquiry and to follow up as necessary in relation to potential or ongoing projects. We do not use your data for marketing purposes and we do not share it with third parties, except where required by law.',
+                  'We use your contact details solely to respond to your enquiry and to follow up as necessary in relation to potential or ongoing projects. We do not use your data for marketing purposes and we do not sell it or share it with third parties, except where required by law. Messages sent through our contact form are delivered to us by an email service provider, Resend, which processes them on our behalf and may do so outside the UK.',
               },
               {
                 title: '4. How long we keep your data',

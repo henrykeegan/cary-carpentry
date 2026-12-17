@@ -32,9 +32,17 @@ export default function ContactForm() {
     e.preventDefault()
     setStatus('sending')
 
-    // Simulate submission — replace with real API call
-    await new Promise((resolve) => setTimeout(resolve, 800))
-    setStatus('sent')
+    const website = new FormData(e.currentTarget as HTMLFormElement).get('website')
+    try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...form, website }),
+      })
+      setStatus(response.ok ? 'sent' : 'error')
+    } catch {
+      setStatus('error')
+    }
   }
 
   if (status === 'sent') {
@@ -58,12 +66,14 @@ export default function ContactForm() {
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
         {/* Name */}
         <div>
-          <label className="block font-sans text-xs tracking-[0.15em] uppercase text-text-muted mb-3">
+          <label htmlFor="name" className="block font-sans text-xs tracking-[0.15em] uppercase text-text-muted mb-3">
             Full name <span className="text-accent">*</span>
           </label>
           <input
             type="text"
+            id="name"
             name="name"
+            autoComplete="name"
             value={form.name}
             onChange={handleChange}
             required
@@ -74,12 +84,14 @@ export default function ContactForm() {
 
         {/* Email */}
         <div>
-          <label className="block font-sans text-xs tracking-[0.15em] uppercase text-text-muted mb-3">
+          <label htmlFor="email" className="block font-sans text-xs tracking-[0.15em] uppercase text-text-muted mb-3">
             Email address <span className="text-accent">*</span>
           </label>
           <input
             type="email"
+            id="email"
             name="email"
+            autoComplete="email"
             value={form.email}
             onChange={handleChange}
             required
@@ -90,12 +102,14 @@ export default function ContactForm() {
 
         {/* Phone */}
         <div>
-          <label className="block font-sans text-xs tracking-[0.15em] uppercase text-text-muted mb-3">
+          <label htmlFor="phone" className="block font-sans text-xs tracking-[0.15em] uppercase text-text-muted mb-3">
             Phone number
           </label>
           <input
             type="tel"
+            id="phone"
             name="phone"
+            autoComplete="tel"
             value={form.phone}
             onChange={handleChange}
             className="w-full border-b border-stone-300 bg-transparent py-3 font-sans text-sm text-primary placeholder:text-stone-400 focus:outline-none focus:border-primary transition-colors"
@@ -105,10 +119,11 @@ export default function ContactForm() {
 
         {/* Project type */}
         <div>
-          <label className="block font-sans text-xs tracking-[0.15em] uppercase text-text-muted mb-3">
+          <label htmlFor="projectType" className="block font-sans text-xs tracking-[0.15em] uppercase text-text-muted mb-3">
             Type of project
           </label>
           <select
+            id="projectType"
             name="projectType"
             value={form.projectType}
             onChange={handleChange}
@@ -126,12 +141,13 @@ export default function ContactForm() {
 
       {/* Location */}
       <div>
-        <label className="block font-sans text-xs tracking-[0.15em] uppercase text-text-muted mb-3">
+        <label htmlFor="location" className="block font-sans text-xs tracking-[0.15em] uppercase text-text-muted mb-3">
           Property location
         </label>
         <input
           type="text"
-          name="location"
+          id="location"
+            name="location"
           value={form.location}
           onChange={handleChange}
           className="w-full border-b border-stone-300 bg-transparent py-3 font-sans text-sm text-primary placeholder:text-stone-400 focus:outline-none focus:border-primary transition-colors"
@@ -141,11 +157,12 @@ export default function ContactForm() {
 
       {/* Message */}
       <div>
-        <label className="block font-sans text-xs tracking-[0.15em] uppercase text-text-muted mb-3">
+        <label htmlFor="message" className="block font-sans text-xs tracking-[0.15em] uppercase text-text-muted mb-3">
           Tell us about your project <span className="text-accent">*</span>
         </label>
         <textarea
-          name="message"
+          id="message"
+            name="message"
           value={form.message}
           onChange={handleChange}
           required
@@ -155,7 +172,23 @@ export default function ContactForm() {
         />
       </div>
 
-      <div className="flex items-center justify-between pt-4">
+      {/* Hidden from people; bots tend to fill it in */}
+      <div className="hidden" aria-hidden="true">
+        <input type="text" name="website" tabIndex={-1} autoComplete="off" />
+      </div>
+
+      {status === 'error' && (
+        <p role="alert" className="border border-red-800 px-5 py-4 font-sans text-sm text-red-800 leading-relaxed">
+          Sorry, your message could not be sent. Please try again, call{' '}
+          <a href="tel:+447585443403" className="underline">07585 443403</a> or email{' '}
+          <a href="mailto:rich@carycarpentryandbuilding.co.uk" className="underline">
+            rich@carycarpentryandbuilding.co.uk
+          </a>
+          .
+        </p>
+      )}
+
+      <div className="flex flex-col gap-6 sm:flex-row sm:items-center justify-between pt-4">
         <p className="font-sans text-xs text-text-muted">
           By submitting this form you agree to our{' '}
           <a href="/privacy-policy" className="underline hover:text-primary">

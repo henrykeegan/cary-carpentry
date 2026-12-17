@@ -26,7 +26,7 @@ export default function ContactPage() {
 
       <Section>
         <Container>
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-12 xl:gap-24">
             {/* Contact info */}
             <div className="lg:col-span-4">
               <p className="font-sans text-xs tracking-[0.2em] uppercase text-accent mb-8">
